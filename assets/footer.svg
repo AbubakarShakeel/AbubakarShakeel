@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="900" height="130" role="img" aria-label="Thanks for visiting">
+<style>.w1{animation:m 6s linear infinite}.w2{animation:m 4s linear infinite}@keyframes m{to{transform:translateX(-300px)}}</style>
+<defs><pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".05"/></pattern></defs>
+<rect width="900" height="130" rx="14" fill="#0b0718"/>
+<path class="w1" d="M0 85q75 -30 150 0t150 0q75 -30 150 0t150 0q75 -30 150 0t150 0q75 -30 150 0t150 0q75 -30 150 0t150 0q75 -30 150 0t150 0V140H0Z" fill="#ff2bd6" opacity="0.5"/><path class="w2" d="M0 98q75 -30 150 0t150 0q75 -30 150 0t150 0q75 -30 150 0t150 0q75 -30 150 0t150 0q75 -30 150 0t150 0q75 -30 150 0t150 0V140H0Z" fill="#00f6ff" opacity="0.4"/><text x="450" y="45" font-family="'Courier New',Consolas,monospace" font-weight="bold" font-size="20" fill="#fff" text-anchor="middle">THANKS FOR VISITING // SEE YOU IN THE GRID</text>
+<rect width="900" height="130" rx="14" fill="url(#s)"/>
+</svg>
